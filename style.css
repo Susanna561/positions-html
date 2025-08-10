@@ -1,0 +1,179 @@
+header{
+   padding: 30px;
+}
+.container{
+  /*border: 2px solid black;*/
+    height: 800px;
+    position: relative;
+    
+}
+img{
+    width: 100%;
+}
+p{
+   top: 350px;
+   position: absolute;
+   font-size: 40px; 
+   margin-left: 630px;
+   color: white;
+}
+strong{
+    background-color: black;
+    padding: 10px;
+}
+.container{
+/*  border: 2px solid black;*/
+}
+.houses{
+  /*  border: 2px solid black;*/
+}
+
+.Summerhouse{
+   /*border: 2px solid black;*/
+ display: inline-block;
+ width: 300px;
+ height: 300px;
+ margin-left: 20px;
+position: relative;
+
+}
+.Brickhouse{
+  /*  border: 2px solid black;*/
+ display: inline-block;
+width: 300px;
+ height: 300px;
+ position: relative;
+ margin-left: 20px;
+}
+.Renovated{
+  /*  border: 2px solid black;*/
+ display: inline-block;
+ width: 300px;
+ height: 300px;
+ position: relative;
+ margin-left: 20px;
+}
+.Barnhouse{
+   /* border: 2px solid black;*/
+ display: inline-block;
+ width: 300px;
+ height: 300px;
+ position: relative;
+ margin-left: 20px;
+}
+.a1{
+    width: 100%;
+}
+.b1{
+    width: 100%;
+}
+.c1{
+    width: 100%;
+}
+.d1{
+    width: 100%;
+}
+.H{
+   background-color: black;
+    color:white;
+    padding: 5px;
+    position: absolute;
+    bottom: 250px;
+}
+.O{
+   background-color: black;
+    color: white;
+    padding: 5px;
+    position: absolute;
+    bottom: 250px;
+}
+.U{
+   background-color: black;
+    color: white;
+    padding: 5px;
+    position: absolute;
+    bottom: 250px;
+}
+.S{
+   background-color: black;
+    color: white;
+    padding: 5px;
+    position: absolute;
+    bottom: 250px;
+}
+.houses{
+ /* border: 2px solid black;*/
+    
+}
+.summer{
+  /* border: 2px solid black;*/
+ display: inline-block;
+ width: 300px;
+ height: 300px;
+ margin-left: 20px;
+ position: relative;
+}
+.brick{
+  /*  border: 2px solid black;*/
+ display: inline-block;
+width: 300px;
+ height: 300px;
+ position: relative;
+ margin-left: 20px;
+}
+.renovated{
+   /* border: 2px solid black;*/
+ display: inline-block;
+ width: 300px;
+ height: 300px;
+ position: relative;
+ margin-left: 20px;
+}
+.barn{
+   /* border: 2px solid black;*/
+ display: inline-block;
+ width: 300px;
+ height: 300px;
+ position: relative;
+ margin-left: 20px;
+}
+.e1{
+    width: 100%;
+}
+.f1{
+    width: 100%;
+}
+.g1{
+    width: 100%;
+}
+.h1{
+    width: 100%;
+}
+.P{
+    background-color: black;
+    color: white;
+    padding: 5px;
+    position: absolute;
+    bottom: 250px;
+}
+.L{
+    background-color: black;
+    color: white;
+    padding: 5px;
+    position: absolute;
+    bottom: 250px;
+}
+.A{
+    background-color: black;
+    color: white;
+    padding: 5px;
+    position: absolute;
+    bottom: 250px;
+}
+.C{
+    background-color: black;
+    color: white;
+    padding: 5px;
+    position: absolute;
+    bottom: 250px;
+}
